@@ -4,6 +4,7 @@
 import { writeFileSync, readFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import { profile, experience, projects, moreProjects, stack, education, certifications } from './data.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -560,8 +561,10 @@ cards.footer = () => {
 };
 
 /* ---------- README ---------- */
+const versions = {};
 const img = (file, width, alt, href) => {
-  const tag = `<img src="profile/cards/${file}" width="${width}" alt="${esc(alt)}">`;
+  const v = versions[file] ? `?v=${versions[file]}` : '';
+  const tag = `<img src="profile/cards/${file}${v}" width="${width}" alt="${esc(alt)}">`;
   return href ? `<a href="${esc(href)}">${tag}</a>` : tag;
 };
 
@@ -632,6 +635,10 @@ socials.forEach((s) => (out[`social-${s[0]}.svg`] = cards.social(s)));
 
 rmSync(cardsDir, { recursive: true, force: true });
 mkdirSync(cardsDir, { recursive: true });
-for (const [file, fn] of Object.entries(out)) writeFileSync(join(cardsDir, file), fn());
+for (const [file, fn] of Object.entries(out)) {
+  const content = fn();
+  versions[file] = createHash('sha1').update(content).digest('hex').slice(0, 8);
+  writeFileSync(join(cardsDir, file), content);
+}
 writeFileSync(join(root, 'README.md'), readme(stats));
 console.log(`Built ${Object.keys(out).length} cards · ${stats.total} contributions · ${stats.repos} repos`);
