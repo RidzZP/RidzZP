@@ -278,7 +278,7 @@ cards.hero = () => {
     ${dchips}
   </g>
 
-  <g transform="translate(840 60)" class="rise" style="animation-delay:.2s">
+  <g transform="translate(840 60)"><g class="rise" style="animation-delay:.2s">
     <rect width="300" height="260" rx="16" fill="#0B1020" fill-opacity=".85" stroke="${C.line}"/>
     <circle cx="22" cy="22" r="5" fill="#FF5F57"/><circle cx="40" cy="22" r="5" fill="#FEBC2E"/><circle cx="58" cy="22" r="5" fill="#28C840"/>
     <text x="280" y="26" text-anchor="end" class="m" font-size="11" fill="${C.dim}">ridz.ts</text>
@@ -292,7 +292,7 @@ cards.hero = () => {
       <text x="36" y="194" fill="${C.cyan}">openToTalk<tspan fill="${C.muted}">:</tspan> <tspan fill="${C.pink}">true</tspan></text>
       <text x="20" y="220" fill="${C.muted}">};<tspan class="cur" fill="${C.cyan}"> ▍</tspan></text>
     </g>
-  </g>`;
+  </g></g>`;
   return svg(W, H, id, body, `${profile.name}, ${profile.role}`);
 };
 
