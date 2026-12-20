@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" fill="none" role="img" aria-labelledby="more-t">
+  <title id="more-t">Other projects</title>
+  <defs>
+    <linearGradient id="more-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="more-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="more-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="more-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <rect x="8" y="8" width="1184" height="180" rx="18" fill="url(#more-card)"/>
+  <rect x="8" y="8" width="1184" height="180" rx="18" fill="url(#more-glow)"/>
+  <rect x="8.5" y="8.5" width="1183" height="179" rx="17.5" stroke="url(#more-edge)"/>
+  <text x="40" y="52" class="m" font-size="12" letter-spacing="1.5" fill="#8A93AD"><tspan fill="url(#more-g)">//</tspan> ALSO BUILT</text>
+  <text x="40" y="92" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  IATA CASS &amp; Data Mining</text><text x="62" y="112" class="s" font-size="12.5" fill="#8A93AD">Python tools for cargo settlement</text><text x="413.3333333333333" y="92" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  Crew Transport Scheduler</text><text x="435.3333333333333" y="112" class="s" font-size="12.5" fill="#8A93AD">Driver pickups for flight crews</text><text x="786.6666666666666" y="92" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  AI Complaint Chatbot</text><text x="808.6666666666666" y="112" class="s" font-size="12.5" fill="#8A93AD">Automated ticketing with NLU</text><text x="40" y="144" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  Katarasa</text><text x="62" y="164" class="s" font-size="12.5" fill="#8A93AD">F&amp;B ordering &amp; payments</text><text x="413.3333333333333" y="144" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  Jaja Auto</text><text x="435.3333333333333" y="164" class="s" font-size="12.5" fill="#8A93AD">Vehicle listings &amp; financing</text><text x="786.6666666666666" y="144" class="s" font-size="15" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">◆</tspan>  Complaint Reporting App</text><text x="808.6666666666666" y="164" class="s" font-size="12.5" fill="#8A93AD">React Native mobile app</text>
+</svg>

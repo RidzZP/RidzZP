@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" fill="none" role="img" aria-labelledby="metrics-t">
+  <title id="metrics-t">3617 contributions, 14-day longest streak, 29 public repos</title>
+  <defs>
+    <linearGradient id="metrics-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="metrics-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="metrics-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="metrics-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <g class="rise" style="animation-delay:0s">
+    <rect x="14" y="8" width="284" height="154" rx="18" fill="url(#metrics-card)"/>
+    <rect x="14.5" y="8.5" width="283" height="153" rx="17.5" stroke="url(#metrics-edge)"/>
+    <rect x="38" y="32" width="28" height="3" rx="1.5" fill="url(#metrics-g)"/>
+    <text x="38" y="94" class="s" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#E6E9F2">4+</text>
+    <text x="38" y="122" class="m" font-size="12" letter-spacing="1.4" fill="#22D3EE">YEARS BUILDING</text>
+    <text x="38" y="144" class="s" font-size="13" fill="#8A93AD">production software</text>
+  </g>
+  <g class="rise" style="animation-delay:0.08s">
+    <rect x="310" y="8" width="284" height="154" rx="18" fill="url(#metrics-card)"/>
+    <rect x="310.5" y="8.5" width="283" height="153" rx="17.5" stroke="url(#metrics-edge)"/>
+    <rect x="334" y="32" width="28" height="3" rx="1.5" fill="url(#metrics-g)"/>
+    <text x="334" y="94" class="s" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#E6E9F2">3,617</text>
+    <text x="334" y="122" class="m" font-size="12" letter-spacing="1.4" fill="#22D3EE">CONTRIBUTIONS</text>
+    <text x="334" y="144" class="s" font-size="13" fill="#8A93AD">all time on GitHub</text>
+  </g>
+  <g class="rise" style="animation-delay:0.16s">
+    <rect x="606" y="8" width="284" height="154" rx="18" fill="url(#metrics-card)"/>
+    <rect x="606.5" y="8.5" width="283" height="153" rx="17.5" stroke="url(#metrics-edge)"/>
+    <rect x="630" y="32" width="28" height="3" rx="1.5" fill="url(#metrics-g)"/>
+    <text x="630" y="94" class="s" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#E6E9F2">14d</text>
+    <text x="630" y="122" class="m" font-size="12" letter-spacing="1.4" fill="#22D3EE">LONGEST STREAK</text>
+    <text x="630" y="144" class="s" font-size="13" fill="#8A93AD">current: 1 day</text>
+  </g>
+  <g class="rise" style="animation-delay:0.24s">
+    <rect x="902" y="8" width="284" height="154" rx="18" fill="url(#metrics-card)"/>
+    <rect x="902.5" y="8.5" width="283" height="153" rx="17.5" stroke="url(#metrics-edge)"/>
+    <rect x="926" y="32" width="28" height="3" rx="1.5" fill="url(#metrics-g)"/>
+    <text x="926" y="94" class="s" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#E6E9F2">29</text>
+    <text x="926" y="122" class="m" font-size="12" letter-spacing="1.4" fill="#22D3EE">PUBLIC REPOS</text>
+    <text x="926" y="144" class="s" font-size="13" fill="#8A93AD">5 followers</text>
+  </g>
+</svg>

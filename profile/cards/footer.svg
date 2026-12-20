@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none" role="img" aria-labelledby="footer-t">
+  <title id="footer-t">Let's build something great together</title>
+  <defs>
+    <linearGradient id="footer-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="footer-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="footer-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="footer-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <clipPath id="f-clip"><rect x="8" y="8" width="1184" height="204" rx="24"/></clipPath>
+  <g clip-path="url(#f-clip)">
+    <rect width="1200" height="220" fill="#0A0E1A"/>
+    <rect width="1200" height="220" fill="url(#footer-g)" opacity=".14"/>
+    <path d="M0 160 C 200 110, 400 210, 600 160 S 1000 110, 1200 160 V 220 H 0 Z" fill="url(#footer-g)" opacity=".18">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 160 C 200 110, 400 210, 600 160 S 1000 110, 1200 160 V 220 H 0 Z;M0 150 C 200 200, 400 100, 600 150 S 1000 200, 1200 150 V 220 H 0 Z;M0 160 C 200 110, 400 210, 600 160 S 1000 110, 1200 160 V 220 H 0 Z"/>
+    </path>
+  </g>
+  <rect x="8.5" y="8.5" width="1183" height="203" rx="23.5" stroke="url(#footer-edge)"/>
+  <text x="600" y="78" text-anchor="middle" class="m" font-size="13" letter-spacing="2" fill="#8A93AD">HAVE A SYSTEM THAT NEEDS BUILDING?</text>
+  <text x="600" y="124" text-anchor="middle" class="s" font-size="38" font-weight="800" letter-spacing="-1" fill="#E6E9F2">Let's build something <tspan fill="url(#footer-g)">great</tspan> together.</text>
+  <text x="600" y="160" text-anchor="middle" class="m" font-size="13" fill="#22D3EE">ridzprog@gmail.com  ·  ridwanzulfahmi.tech</text>
+</svg>

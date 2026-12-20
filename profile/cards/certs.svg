@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" fill="none" role="img" aria-labelledby="certs-t">
+  <title id="certs-t">Certifications and awards</title>
+  <defs>
+    <linearGradient id="certs-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="certs-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="certs-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="certs-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <rect x="8" y="8" width="584" height="284" rx="18" fill="url(#certs-card)"/>
+  <rect x="8" y="8" width="584" height="284" rx="18" fill="url(#certs-glow)"/>
+  <rect x="8.5" y="8.5" width="583" height="283" rx="17.5" stroke="url(#certs-edge)"/>
+  <text x="40" y="52" class="m" font-size="12" letter-spacing="1.5" fill="#8A93AD"><tspan fill="url(#certs-g)">//</tspan> CERTIFICATIONS &amp; AWARDS</text>
+  <text x="40" y="92" class="s" font-size="14.5" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">✦</tspan>  Generative AI Essentials on AWS</text>
+  <text x="62" y="110" class="m" font-size="11" fill="#5B6480">AWS · Sep 2025</text>
+  <text x="40" y="134" class="s" font-size="14.5" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">✦</tspan>  AWS Cloud Architecture: Migration &amp; Network…</text>
+  <text x="62" y="152" class="m" font-size="11" fill="#5B6480">AWS · Aug 2025</text>
+  <text x="40" y="176" class="s" font-size="14.5" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">✦</tspan>  AWS Cloud Foundations</text>
+  <text x="62" y="194" class="m" font-size="11" fill="#5B6480">AWS · Aug 2025</text>
+  <text x="40" y="218" class="s" font-size="14.5" font-weight="600" fill="#E6E9F2"><tspan fill="#A78BFA">✦</tspan>  CI/CD Training</text>
+  <text x="62" y="236" class="m" font-size="11" fill="#5B6480">ID-Networkers · Aug 2024</text>
+  <text x="40" y="260" class="s" font-size="14.5" font-weight="600" fill="#E6E9F2"><tspan fill="#F472B6">★</tspan>  2nd Place · IT Web Competition</text>
+  <text x="62" y="278" class="m" font-size="11" fill="#5B6480">Universitas Kuningan · Dec 2022</text>
+</svg>

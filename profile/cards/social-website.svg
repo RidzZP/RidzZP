@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="150" viewBox="0 0 240 150" fill="none" role="img" aria-labelledby="s-website-t">
+  <title id="s-website-t">Website</title>
+  <defs>
+    <linearGradient id="s-website-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="s-website-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="s-website-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="s-website-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <rect x="8" y="8" width="224" height="134" rx="16" fill="url(#s-website-card)"/>
+  <rect x="8" y="8" width="224" height="134" rx="16" fill="url(#s-website-glow)"/>
+  <rect x="8.5" y="8.5" width="223" height="133" rx="15.5" stroke="url(#s-website-edge)"/>
+  <circle cx="44" cy="52" r="18" fill="url(#s-website-g)" opacity=".18"/>
+  <circle cx="44" cy="52" r="17.5" stroke="url(#s-website-g)"/>
+  <text x="44" y="57" text-anchor="middle" class="m" font-size="11" font-weight="700" fill="#E6E9F2">www</text>
+  <text x="210" y="58" text-anchor="end" class="s" font-size="18" fill="#5B6480">↗</text>
+  <text x="26" y="104" class="s" font-size="17" font-weight="700" fill="#E6E9F2">Website</text>
+  <text x="26" y="124" class="m" font-size="11" fill="#8A93AD">ridwanzulfahmi.tech</text>
+</svg>

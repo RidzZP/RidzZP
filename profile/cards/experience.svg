@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="616" viewBox="0 0 1200 616" fill="none" role="img" aria-labelledby="experience-t">
+  <title id="experience-t">Experience: Full Stack Developer at MY INDO AIRLINES</title>
+  <defs>
+    <linearGradient id="experience-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="experience-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151B2E"/><stop offset="1" stop-color="#0F1424"/>
+    </linearGradient>
+    <linearGradient id="experience-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/><stop offset=".35" stop-color="#232B45"/><stop offset="1" stop-color="#232B45"/>
+    </linearGradient>
+    <radialGradient id="experience-glow" cx=".1" cy="0" r=".9">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".16"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .s{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .rise{animation:rise .7s ease-out both}
+  </style>
+
+  <rect x="8" y="8" width="1184" height="600" rx="18" fill="url(#experience-card)"/>
+  <rect x="8" y="8" width="1184" height="600" rx="18" fill="url(#experience-glow)"/>
+  <rect x="8.5" y="8.5" width="1183" height="599" rx="17.5" stroke="url(#experience-edge)"/>
+  <text x="40" y="52" class="m" font-size="12" letter-spacing="1.5" fill="#8A93AD"><tspan fill="url(#experience-g)">//</tspan> EXPERIENCE</text>
+  <text x="1160" y="52" text-anchor="end" class="s" font-size="13" fill="#8A93AD">full history on LinkedIn ↗</text>
+  <line x1="250" y1="94" x2="250" y2="478" stroke="url(#experience-g)" stroke-opacity=".45" stroke-width="2"/>
+  
+  <g class="rise" style="animation-delay:0s">
+    <text x="220" y="99" text-anchor="end" class="m" font-size="13" fill="#34D399">Jul 2026 — Present</text>
+    <text x="220" y="120" text-anchor="end" class="s" font-size="12" fill="#5B6480">Jakarta</text>
+    <circle cx="250" cy="94" r="8" fill="#34D399" opacity=".25"/><circle cx="250" cy="94" r="5" fill="#34D399"/>
+    <text x="280" y="100" class="s" font-size="20" font-weight="700" fill="#E6E9F2">Full Stack Developer <tspan fill="#5B6480" font-weight="400">at</tspan> <tspan fill="url(#experience-g)">MY INDO AIRLINES</tspan></text>
+    <text x="280" y="128" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Warehouse system for 200K+ aircraft parts with full movement history</text><text x="280" y="150" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Flight movement tracking over 2M+ records, 1K+ new movements daily</text>
+    <g><rect x="280" y="168" width="54" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="307" y="183.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Azure</text></g><g><rect x="342" y="168" width="67" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="375.5" y="183.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">ASP.NET</text></g><g><rect x="417" y="168" width="33" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="433.5" y="183.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">C#</text></g><g><rect x="458" y="168" width="60" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="488" y="183.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Golang</text></g><g><rect x="526" y="168" width="87" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="569.5" y="183.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">SQL Server</text></g>
+  </g>
+  <g class="rise" style="animation-delay:0.1s">
+    <text x="220" y="227" text-anchor="end" class="m" font-size="13" fill="#8A93AD">Jul 2025 — Dec 2025</text>
+    <text x="220" y="248" text-anchor="end" class="s" font-size="12" fill="#5B6480">Remote · Argentina</text>
+    <circle cx="250" cy="222" r="5" fill="#0A0E1A" stroke="#A78BFA" stroke-width="2"/>
+    <text x="280" y="228" class="s" font-size="20" font-weight="700" fill="#E6E9F2">Full Stack Developer <tspan fill="#5B6480" font-weight="400">at</tspan> <tspan fill="url(#experience-g)">Shoppias LLC</tspan></text>
+    <text x="280" y="256" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> APIs &amp; databases for a large-scale US legal platform (Law Firm Campos)</text><text x="280" y="278" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Led AI legal chatbot &amp; consultant assistant, Zoho / Clio integrations</text>
+    <g><rect x="280" y="296" width="67" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="313.5" y="311.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Node.js</text></g><g><rect x="355" y="296" width="33" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="371.5" y="311.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">AI</text></g><g><rect x="396" y="296" width="74" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="433" y="311.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Zoho CRM</text></g><g><rect x="478" y="296" width="47" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="501.5" y="311.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Clio</text></g><g><rect x="533" y="296" width="74" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="570" y="311.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Payments</text></g>
+  </g>
+  <g class="rise" style="animation-delay:0.2s">
+    <text x="220" y="355" text-anchor="end" class="m" font-size="13" fill="#8A93AD">Aug 2023 — Jul 2026</text>
+    <text x="220" y="376" text-anchor="end" class="s" font-size="12" fill="#5B6480">Jakarta</text>
+    <circle cx="250" cy="350" r="5" fill="#0A0E1A" stroke="#A78BFA" stroke-width="2"/>
+    <text x="280" y="356" class="s" font-size="20" font-weight="700" fill="#E6E9F2">Full Stack Developer <tspan fill="#5B6480" font-weight="400">at</tspan> <tspan fill="url(#experience-g)">PT Erlangga Group</tspan></text>
+    <text x="280" y="384" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Led 6+ web &amp; mobile apps: e-commerce, travel, F&amp;B, automotive</text><text x="280" y="406" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Microservices with Kafka &amp; RabbitMQ, GCP infra, CI/CD on GitLab</text>
+    <g><rect x="280" y="424" width="54" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="307" y="439.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">React</text></g><g><rect x="342" y="424" width="101" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="392.5" y="439.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">React Native</text></g><g><rect x="451" y="424" width="54" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="478" y="439.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Kafka</text></g><g><rect x="513" y="424" width="40" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="533" y="439.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">GCP</text></g><g><rect x="561" y="424" width="60" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="591" y="439.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">Docker</text></g>
+  </g>
+  <g class="rise" style="animation-delay:0.30000000000000004s">
+    <text x="220" y="483" text-anchor="end" class="m" font-size="13" fill="#8A93AD">Jan 2023 — May 2023</text>
+    <text x="220" y="504" text-anchor="end" class="s" font-size="12" fill="#5B6480">Bekasi</text>
+    <circle cx="250" cy="478" r="5" fill="#0A0E1A" stroke="#A78BFA" stroke-width="2"/>
+    <text x="280" y="484" class="s" font-size="20" font-weight="700" fill="#E6E9F2">Software Engineer <tspan fill="#5B6480" font-weight="400">at</tspan> <tspan fill="url(#experience-g)">CFCD</tspan></text>
+    <text x="280" y="512" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> Internal dashboards for CSR program tracking &amp; reporting</text><text x="280" y="534" class="s" font-size="14" fill="#8A93AD"><tspan fill="#22D3EE">▸</tspan> REST APIs for web &amp; mobile with real-time data sync</text>
+    <g><rect x="280" y="552" width="74" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="317" y="567.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">REST API</text></g><g><rect x="362" y="552" width="80" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="402" y="567.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">WordPress</text></g><g><rect x="450" y="552" width="54" height="23" rx="11.5" fill="#1A2138" stroke="#232B45"/><text x="477" y="567.35" text-anchor="middle" class="m" font-size="11" fill="#8A93AD">MySQL</text></g>
+  </g>
+</svg>
