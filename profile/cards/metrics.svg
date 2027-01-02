@@ -42,7 +42,7 @@
     <rect x="630" y="32" width="28" height="3" rx="1.5" fill="url(#metrics-g)"/>
     <text x="630" y="94" class="s" font-size="46" font-weight="800" letter-spacing="-1.5" fill="#E6E9F2">14d</text>
     <text x="630" y="122" class="m" font-size="12" letter-spacing="1.4" fill="#22D3EE">LONGEST STREAK</text>
-    <text x="630" y="144" class="s" font-size="13" fill="#8A93AD">current: 4 days</text>
+    <text x="630" y="144" class="s" font-size="13" fill="#8A93AD">current: 0 days</text>
   </g>
   <g class="rise" style="animation-delay:0.24s">
     <rect x="902" y="8" width="284" height="154" rx="18" fill="url(#metrics-card)"/>
